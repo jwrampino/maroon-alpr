@@ -1,71 +1,85 @@
 {
-  "generated_at": "2026-09-08T00:53:02.368071+00:00",
-  "n_cameras_total": 23,
+  "generated_at": "2026-09-08T01:13:15.192769+00:00",
+  "n_cameras_total": 69,
   "n_cameras_by_neighborhood": {
+    "NaN": 46,
     "Hyde Park": 21,
     "Woodlawn": 1,
     "Kenwood": 1
   },
   "tag_missingness": {
-    "operator:wikidata": {
-      "pct_missing": 0.8695652173913043,
-      "n_missing": 20,
-      "n_present": 3
+    "note": {
+      "pct_missing": 0.9420289855072463,
+      "n_missing": 65,
+      "n_present": 4
+    },
+    "operator:short": {
+      "pct_missing": 0.9420289855072463,
+      "n_missing": 65,
+      "n_present": 4
     },
     "mapillary": {
-      "pct_missing": 0.8695652173913043,
-      "n_missing": 20,
-      "n_present": 3
+      "pct_missing": 0.782608695652174,
+      "n_missing": 54,
+      "n_present": 15
     },
-    "camera:mount": {
-      "pct_missing": 0.6086956521739131,
-      "n_missing": 14,
-      "n_present": 9
+    "operator:wikidata": {
+      "pct_missing": 0.7101449275362319,
+      "n_missing": 49,
+      "n_present": 20
     },
     "operator": {
-      "pct_missing": 0.5652173913043478,
-      "n_missing": 13,
-      "n_present": 10
+      "pct_missing": 0.6086956521739131,
+      "n_missing": 42,
+      "n_present": 27
+    },
+    "camera:mount": {
+      "pct_missing": 0.5362318840579711,
+      "n_missing": 37,
+      "n_present": 32
     },
     "manufacturer": {
-      "pct_missing": 0.34782608695652173,
-      "n_missing": 8,
-      "n_present": 15
+      "pct_missing": 0.36231884057971014,
+      "n_missing": 25,
+      "n_present": 44
     },
     "manufacturer:wikidata": {
-      "pct_missing": 0.34782608695652173,
-      "n_missing": 8,
-      "n_present": 15
+      "pct_missing": 0.36231884057971014,
+      "n_missing": 25,
+      "n_present": 44
     },
-    "camera:type": {
-      "pct_missing": 0.0,
-      "n_missing": 0,
-      "n_present": 23
+    "surveillance:zone": {
+      "pct_missing": 0.30434782608695654,
+      "n_missing": 21,
+      "n_present": 48
+    },
+    "surveillance": {
+      "pct_missing": 0.30434782608695654,
+      "n_missing": 21,
+      "n_present": 48
     },
     "direction": {
       "pct_missing": 0.0,
       "n_missing": 0,
-      "n_present": 23
+      "n_present": 69
     },
     "man_made": {
       "pct_missing": 0.0,
       "n_missing": 0,
-      "n_present": 23
+      "n_present": 69
     },
-    "surveillance": {
+    "camera:type": {
       "pct_missing": 0.0,
       "n_missing": 0,
-      "n_present": 23
-    },
-    "surveillance:zone": {
-      "pct_missing": 0.0,
-      "n_missing": 0,
-      "n_present": 23
+      "n_present": 69
     },
     "surveillance:type": {
       "pct_missing": 0.0,
       "n_missing": 0,
-      "n_present": 23
+      "n_present": 69
     }
-  }
+  },
+  "is_uchicago_cutoff_m": 40,
+  "n_cameras_uchicago": 19,
+  "n_cameras_non_uchicago": 50
 }
