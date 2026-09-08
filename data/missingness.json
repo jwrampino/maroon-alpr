@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-09-08T00:40:30.833047+00:00",
+  "n_cameras_total": 23,
+  "n_cameras_by_neighborhood": {
+    "Hyde Park": 21,
+    "Woodlawn": 1,
+    "Kenwood": 1
+  },
+  "n_cameras_uchicago": 0,
+  "n_cameras_non_uchicago": 23,
+  "tag_missingness": {
+    "operator:wikidata": {
+      "pct_missing": 0.8695652173913043,
+      "n_missing": 20,
+      "n_present": 3
+    },
+    "mapillary": {
+      "pct_missing": 0.8695652173913043,
+      "n_missing": 20,
+      "n_present": 3
+    },
+    "camera:mount": {
+      "pct_missing": 0.6086956521739131,
+      "n_missing": 14,
+      "n_present": 9
+    },
+    "operator": {
+      "pct_missing": 0.5652173913043478,
+      "n_missing": 13,
+      "n_present": 10
+    },
+    "manufacturer": {
+      "pct_missing": 0.34782608695652173,
+      "n_missing": 8,
+      "n_present": 15
+    },
+    "manufacturer:wikidata": {
+      "pct_missing": 0.34782608695652173,
+      "n_missing": 8,
+      "n_present": 15
+    },
+    "camera:type": {
+      "pct_missing": 0.0,
+      "n_missing": 0,
+      "n_present": 23
+    },
+    "direction": {
+      "pct_missing": 0.0,
+      "n_missing": 0,
+      "n_present": 23
+    },
+    "man_made": {
+      "pct_missing": 0.0,
+      "n_missing": 0,
+      "n_present": 23
+    },
+    "surveillance": {
+      "pct_missing": 0.0,
+      "n_missing": 0,
+      "n_present": 23
+    },
+    "surveillance:zone": {
+      "pct_missing": 0.0,
+      "n_missing": 0,
+      "n_present": 23
+    },
+    "surveillance:type": {
+      "pct_missing": 0.0,
+      "n_missing": 0,
+      "n_present": 23
+    }
+  },
+  "uchicago_manufacturer_missing_pct": null,
+  "uchicago_operator_missing_pct": null
+}

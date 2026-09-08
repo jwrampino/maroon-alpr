@@ -1,0 +1,502 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-08T00:39:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 11232841648,
+      "lat": 41.7730452,
+      "lon": -87.6058684,
+      "timestamp": "2024-08-27T05:01:14Z",
+      "version": 2,
+      "changeset": 155810494,
+      "user": "Zol87",
+      "uid": 1237170,
+      "tags": {
+        "camera:mount": "traffic_signals",
+        "camera:type": "fixed",
+        "direction": "170",
+        "man_made": "surveillance",
+        "mapillary": "981549783059192",
+        "operator": "Chicago Police Department",
+        "operator:wikidata": "Q1340186",
+        "surveillance": "traffic",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11291211754,
+      "lat": 41.8118225,
+      "lon": -87.5894386,
+      "timestamp": "2024-08-27T05:01:14Z",
+      "version": 2,
+      "changeset": 155810494,
+      "user": "Zol87",
+      "uid": 1237170,
+      "tags": {
+        "camera:mount": "street_lamp",
+        "camera:type": "fixed",
+        "direction": "305",
+        "man_made": "surveillance",
+        "operator": "Chicago Police Department",
+        "operator:wikidata": "Q1340186",
+        "surveillance": "traffic",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11291239836,
+      "lat": 41.7926285,
+      "lon": -87.5800826,
+      "timestamp": "2024-08-27T05:01:14Z",
+      "version": 2,
+      "changeset": 155810494,
+      "user": "Zol87",
+      "uid": 1237170,
+      "tags": {
+        "camera:mount": "traffic_signals",
+        "camera:type": "fixed",
+        "direction": "345",
+        "man_made": "surveillance",
+        "operator": "Chicago Police Department",
+        "operator:wikidata": "Q1340186",
+        "surveillance": "traffic",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11294661195,
+      "lat": 41.7879416,
+      "lon": -87.5891983,
+      "timestamp": "2023-10-28T04:42:41Z",
+      "version": 1,
+      "changeset": 143240787,
+      "user": "JakeTheMoose",
+      "uid": 1898744,
+      "tags": {
+        "camera:mount": "emergency_phone",
+        "camera:type": "fixed",
+        "direction": "105",
+        "man_made": "surveillance",
+        "operator": "University of Chicago Police Department",
+        "surveillance": "traffic",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11294686251,
+      "lat": 41.7877929,
+      "lon": -87.6059183,
+      "timestamp": "2023-10-28T04:51:43Z",
+      "version": 1,
+      "changeset": 143240948,
+      "user": "JakeTheMoose",
+      "uid": 1898744,
+      "tags": {
+        "camera:mount": "emergency_phone",
+        "camera:type": "fixed",
+        "direction": "200",
+        "man_made": "surveillance",
+        "operator": "University of Chicago Police Department",
+        "surveillance": "traffic",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11294686254,
+      "lat": 41.7878543,
+      "lon": -87.6011308,
+      "timestamp": "2023-10-28T04:51:43Z",
+      "version": 1,
+      "changeset": 143240948,
+      "user": "JakeTheMoose",
+      "uid": 1898744,
+      "tags": {
+        "camera:mount": "emergency_phone",
+        "camera:type": "fixed",
+        "direction": "195",
+        "man_made": "surveillance",
+        "operator": "University of Chicago Police Department",
+        "surveillance": "traffic",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184406789,
+      "lat": 41.7948911,
+      "lon": -87.5982617,
+      "timestamp": "2026-07-28T13:39:24Z",
+      "version": 2,
+      "changeset": 186520259,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:mount": "emergency_phone",
+        "camera:type": "fixed",
+        "direction": "70;141",
+        "man_made": "surveillance",
+        "mapillary": "766662710878110",
+        "operator": "University of Chicago Police Department",
+        "surveillance": "traffic",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184445871,
+      "lat": 41.7949036,
+      "lon": -87.601569,
+      "timestamp": "2026-08-12T22:08:22Z",
+      "version": 2,
+      "changeset": 187362925,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:mount": "emergency_phone",
+        "camera:type": "fixed",
+        "direction": "300;66",
+        "man_made": "surveillance",
+        "mapillary": "898117877401633",
+        "operator": "University of Chicago Police Department",
+        "surveillance": "traffic",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14040551201,
+      "lat": 41.797955,
+      "lon": -87.5948945,
+      "timestamp": "2026-07-23T00:45:03Z",
+      "version": 2,
+      "changeset": 186207233,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:mount": "street_lamp",
+        "camera:type": "fixed",
+        "direction": "332",
+        "man_made": "surveillance",
+        "manufacturer": "Motorola Solutions",
+        "manufacturer:wikidata": "Q634815",
+        "operator": "University of Chicago Police Department",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14040552401,
+      "lat": 41.7912594,
+      "lon": -87.6036511,
+      "timestamp": "2026-07-23T00:46:57Z",
+      "version": 2,
+      "changeset": 186207274,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "338",
+        "man_made": "surveillance",
+        "manufacturer": "Motorola Solutions",
+        "manufacturer:wikidata": "Q634815",
+        "operator": "University of Chicago Police Department",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14053880301,
+      "lat": 41.8003872,
+      "lon": -87.6062829,
+      "timestamp": "2026-08-19T13:50:21Z",
+      "version": 2,
+      "changeset": 187691966,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "323",
+        "man_made": "surveillance",
+        "manufacturer": "Motorola Solutions",
+        "manufacturer:wikidata": "Q634815",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14056294301,
+      "lat": 41.7991653,
+      "lon": -87.5949216,
+      "timestamp": "2026-07-28T13:38:22Z",
+      "version": 1,
+      "changeset": 186520211,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "311",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14056313007,
+      "lat": 41.7933784,
+      "lon": -87.5963114,
+      "timestamp": "2026-07-28T13:46:01Z",
+      "version": 1,
+      "changeset": 186520661,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "120",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14056315803,
+      "lat": 41.7913052,
+      "lon": -87.596303,
+      "timestamp": "2026-07-28T13:48:11Z",
+      "version": 1,
+      "changeset": 186520807,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "61;215",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14056323105,
+      "lat": 41.7915576,
+      "lon": -87.5982633,
+      "timestamp": "2026-07-28T13:50:12Z",
+      "version": 1,
+      "changeset": 186520936,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "37;242",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14057206702,
+      "lat": 41.7933089,
+      "lon": -87.6012017,
+      "timestamp": "2026-07-28T22:15:26Z",
+      "version": 1,
+      "changeset": 186547092,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "211",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14062573201,
+      "lat": 41.7954504,
+      "lon": -87.599762,
+      "timestamp": "2026-07-30T21:41:14Z",
+      "version": 1,
+      "changeset": 186670730,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "129",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14062575501,
+      "lat": 41.7965636,
+      "lon": -87.5982195,
+      "timestamp": "2026-07-30T21:43:42Z",
+      "version": 1,
+      "changeset": 186670808,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "40",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14093276601,
+      "lat": 41.7987264,
+      "lon": -87.6061381,
+      "timestamp": "2026-08-13T22:25:07Z",
+      "version": 1,
+      "changeset": 187414683,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "117",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14098046001,
+      "lat": 41.7914289,
+      "lon": -87.5868836,
+      "timestamp": "2026-08-16T01:11:53Z",
+      "version": 2,
+      "changeset": 187513436,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "31;149",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14111296201,
+      "lat": 41.7896981,
+      "lon": -87.5966011,
+      "timestamp": "2026-08-21T21:12:04Z",
+      "version": 1,
+      "changeset": 187817457,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "144;107",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14111297703,
+      "lat": 41.7895829,
+      "lon": -87.5930721,
+      "timestamp": "2026-08-21T21:15:13Z",
+      "version": 1,
+      "changeset": 187817538,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "329",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14111304001,
+      "lat": 41.7895526,
+      "lon": -87.5917173,
+      "timestamp": "2026-08-21T21:17:08Z",
+      "version": 1,
+      "changeset": 187817583,
+      "user": "Bin6754",
+      "uid": 24340466,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "33;139",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    }
+  ]
+}
