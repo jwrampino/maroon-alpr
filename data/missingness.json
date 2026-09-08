@@ -1,13 +1,11 @@
 {
-  "generated_at": "2026-09-08T00:40:30.833047+00:00",
+  "generated_at": "2026-09-08T00:53:02.368071+00:00",
   "n_cameras_total": 23,
   "n_cameras_by_neighborhood": {
     "Hyde Park": 21,
     "Woodlawn": 1,
     "Kenwood": 1
   },
-  "n_cameras_uchicago": 0,
-  "n_cameras_non_uchicago": 23,
   "tag_missingness": {
     "operator:wikidata": {
       "pct_missing": 0.8695652173913043,
@@ -69,7 +67,5 @@
       "n_missing": 0,
       "n_present": 23
     }
-  },
-  "uchicago_manufacturer_missing_pct": null,
-  "uchicago_operator_missing_pct": null
+  }
 }
