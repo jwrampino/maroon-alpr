@@ -79,7 +79,7 @@
       "n_present": 69
     }
   },
-  "is_uchicago_cutoff_m": 40,
-  "n_cameras_uchicago": 19,
-  "n_cameras_non_uchicago": 50
+  "is_uchicago_cutoff_m": 90,
+  "n_cameras_uchicago": 20,
+  "n_cameras_non_uchicago": 49
 }
