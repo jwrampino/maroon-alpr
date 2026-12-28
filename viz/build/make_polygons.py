@@ -1,4 +1,4 @@
-# build campus and neighborhood polygons from raw files, local files only
+# build UChicago-owned property polygons (written to campus.geojson) and the bbox from raw files, local files only
 import json
 from pathlib import Path
 
@@ -35,6 +35,29 @@ def bounds(geom):
     return [min(xs), min(ys), max(xs), max(ys)]
 
 
+def centroid(geom):
+    # centroid of the outer ring with the largest area, shoelace formula, lon and lat are close enough to planar here
+    polys = [geom["coordinates"]] if geom["type"] == "Polygon" else geom["coordinates"]
+    best = None
+    for poly in polys:
+        # coordinates are taken relative to the first vertex, large lon and lat values lose precision in the products
+        ox, oy = poly[0][0][0], poly[0][0][1]
+        ring = [(x - ox, y - oy) for x, y in (p[:2] for p in poly[0])]
+        a = cx = cy = 0.0
+        for (x1, y1), (x2, y2) in zip(ring, ring[1:] + ring[:1]):
+            cross = x1 * y2 - x2 * y1
+            a += cross
+            cx += (x1 + x2) * cross
+            cy += (y1 + y2) * cross
+        if a == 0:
+            continue
+        if best is None or abs(a) > best[0]:
+            best = (abs(a), ox + cx / (3 * a), oy + cy / (3 * a))
+    if best is None:
+        raise RuntimeError("polygon with no area")
+    return best[1], best[2]
+
+
 # neighborhood: kenwood, hyde park, woodlawn
 areas = json.load(open(RAW / "community_areas.geojson"))["features"]
 hood = []
@@ -50,7 +73,8 @@ for f in areas:
 if len(hood) != len(TARGET_AREAS):
     raise RuntimeError(f"expected {len(TARGET_AREAS)} community areas, found {len(hood)}")
 
-# campus: owned and existing parcels, polygons only
+# owned property: every parcel the Maroon file marks as currently owned and existing, polygons only
+# commercial, charter school, and parking parcels are kept, nothing is split out
 props = json.load(open(RAW / "properties.geojson"))["features"]
 campus = []
 for f in props:
@@ -59,13 +83,14 @@ for f in props:
         continue
     if not g or g["type"] not in ("Polygon", "MultiPolygon"):
         continue
+    clon, clat = centroid(g)
     campus.append({
         "type": "Feature",
-        "properties": {},
+        "properties": {"name": p.get("name") or "Unknown", "clon": round(clon, 6), "clat": round(clat, 6)},
         "geometry": {"type": g["type"], "coordinates": round_coords(g["coordinates"])},
     })
 if not campus:
-    raise RuntimeError("no campus parcels after filter")
+    raise RuntimeError("no owned parcels after filter")
 
 # bbox of neighborhood plus buffer, used for the basemap extract and map max bounds
 boxes = [bounds(f["geometry"]) for f in hood]

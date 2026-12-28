@@ -84,6 +84,19 @@ body {
   width: 12px;
 }
 
+/* property name on its centroid, black text with a white outline */
+.parcel-label {
+  color: #000000;
+  font-family: "Georgia", "serif";
+  font-size: 13px;
+  font-weight: bold;
+  max-width: 180px;
+  pointer-events: none;
+  text-align: center;
+  text-shadow: -1.5px -1.5px 0 #fff, 0 -1.5px 0 #fff, 1.5px -1.5px 0 #fff, -1.5px 0 0 #fff,
+    1.5px 0 0 #fff, -1.5px 1.5px 0 #fff, 0 1.5px 0 #fff, 1.5px 1.5px 0 #fff;
+}
+
 /* error text, empty unless something failed */
 #map-error {
   background-color: #ffffff;

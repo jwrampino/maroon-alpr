@@ -295,7 +295,7 @@ async function init() {
   map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
 
   map.on("load", () => {
-    // campus polygons
+    // UChicago-owned property polygons, one color for all
     if (campus) {
       map.addSource("campus", { type: "geojson", data: campus });
       map.addLayer({ id: "campus-fill", type: "fill", source: "campus",
@@ -432,7 +432,28 @@ async function init() {
       content.scrollTop = scroll;
       if (old) old.remove();
     };
+    // name of each property under a click, text on its centroid, cleared by the next click or a camera card
+    let parcelLabels = [];
+    const clearParcelLabels = () => {
+      parcelLabels.forEach((m) => m.remove());
+      parcelLabels = [];
+    };
+    const showParcelLabels = (e) => {
+      const seen = new Set();
+      map.queryRenderedFeatures(e.point, { layers: ["campus-fill"] }).forEach((f) => {
+        const { name, clon, clat } = f.properties;
+        const key = `${name}|${clon}|${clat}`;
+        if (seen.has(key)) return;
+        seen.add(key);
+        const el = document.createElement("div");
+        el.className = "parcel-label";
+        el.textContent = name;
+        parcelLabels.push(new maplibregl.Marker({ element: el, anchor: "center" }).setLngLat([clon, clat]).addTo(map));
+      });
+    };
+
     const openCard = (hit) => {
+      clearParcelLabels();
       cancelClose();
       const feature = byId.get(hit.properties.osm_id);
       showCard(feature, stackAt(feature));
@@ -496,8 +517,12 @@ async function init() {
       pinnedId = id;
     });
     // click on empty map closes a pinned card
+    // click on empty map also names the property under the pointer, on its centroid
     map.on("click", (e) => {
-      if (popup && !map.queryRenderedFeatures(e.point, { layers: ["cameras-hit"] }).length) popup.remove();
+      if (map.queryRenderedFeatures(e.point, { layers: ["cameras-hit"] }).length) return;
+      if (popup) popup.remove();
+      clearParcelLabels();
+      if (map.getLayer("campus-fill")) showParcelLabels(e);
     });
   });
 }
