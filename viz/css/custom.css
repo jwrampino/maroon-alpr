@@ -12,14 +12,12 @@ body {
 
 :root {
   --banner-h: 52px;
-  --map-size: min(100vw, calc(100vh - var(--banner-h)));
 }
 
-/* square map, as large as the frame allows */
+/* landscape map, fills the frame above the legend */
 #map-container {
-  height: var(--map-size);
-  margin: 0 auto;
-  width: var(--map-size);
+  height: calc(100vh - var(--banner-h));
+  width: 100%;
 }
 
 /* legend banner under the map, same width */
@@ -28,13 +26,12 @@ body {
   box-sizing: border-box;
   display: flex;
   flex-wrap: wrap;
-  font-size: 12px;
+  font-size: 13px;
   gap: 4px 16px;
   line-height: 1.3;
-  margin: 0 auto;
   min-height: var(--banner-h);
   padding: 8px 10px;
-  width: var(--map-size);
+  width: 100%;
 }
 
 .legend-item {
@@ -54,54 +51,86 @@ body {
   border: 1px solid #800000;
 }
 
-.swatch-camera {
-  background-color: #1d4ed8;
+.swatch-dot {
   border: 1px solid #ffffff;
   border-radius: 50%;
-  box-shadow: 0 0 0 1px #1d4ed8;
   height: 8px;
   width: 8px;
 }
 
+.swatch-alpr {
+  background-color: #1d4ed8;
+  box-shadow: 0 0 0 1px #1d4ed8;
+}
+
+.swatch-both {
+  background-color: #7c3aed;
+  box-shadow: 0 0 0 1px #7c3aed;
+}
+
+.swatch-cam {
+  background-color: #ea580c;
+  box-shadow: 0 0 0 1px #ea580c;
+}
+
 .swatch-wedge {
-  background-color: rgba(29, 78, 216, 0.28);
-  border: 1px solid rgba(29, 78, 216, 0.6);
+  background-color: rgba(107, 114, 128, 0.28);
+  border: 1px solid rgba(107, 114, 128, 0.6);
+}
+
+.swatch-round {
+  border-radius: 50%;
+  height: 12px;
+  width: 12px;
+}
+
+/* error text, empty unless something failed */
+#map-error {
+  background-color: #ffffff;
+  border: #800000 solid 1px;
+  font-size: 12px;
+  left: 10px;
+  max-width: 60vw;
+  padding: 6px 8px;
+  position: absolute;
+  top: 10px;
+  z-index: 5;
 }
 
 /* popup, same text styles as the incident map */
 .maplibregl-popup-content {
   font-family: "Georgia", "serif";
-  padding: 12px 8px 4px 12px;
+  line-height: 1.3;
+  overflow-y: auto;
+  padding: 0.6em 0.8em;
 }
 
-.maplibregl-popup-close-button {
-  font-size: 18px;
-  padding: 0 6px;
+/* stacked cards for nodes at the same spot */
+.camera-card + .camera-card {
+  border-top: #ececec solid 1px;
+  margin-top: 0.6em;
+  padding-top: 0.6em;
+}
+
+/* sizes are in em, the script sets the popup font size from the zoom */
+.maplibregl-popup {
+  font-size: 13px;
 }
 
 .camera-title {
-  font-size: 16px;
+  font-size: 1.15em;
   font-weight: bold;
-  margin-bottom: 8px;
-  margin-right: 10px;
-  margin-top: 2px;
-  width: 200px;
+  margin: 0 0 0.4em;
 }
 
 .camera-information {
-  margin: 0 12px 2px 0;
-  width: 230px;
-}
-
-.camera-information:last-of-type {
-  margin-bottom: 12px;
+  margin: 0 0 0.2em;
+  width: max-content;
+  max-width: 21em;
 }
 
 @media screen and (max-width: 450px) {
   .camera-information {
-    width: 180px;
-  }
-  .camera-title {
-    width: 170px;
+    max-width: 15em;
   }
 }
