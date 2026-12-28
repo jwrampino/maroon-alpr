@@ -1,1 +1,4 @@
 cache/
+data/go-pmtiles_1.31.2_Windows_x86_64/
+**/__pycache__/
+viz/build/raw/

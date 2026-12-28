@@ -1,0 +1,107 @@
+body {
+  font-family: "Georgia", "serif";
+}
+
+html,
+body {
+  height: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --banner-h: 52px;
+  --map-size: min(100vw, calc(100vh - var(--banner-h)));
+}
+
+/* square map, as large as the frame allows */
+#map-container {
+  height: var(--map-size);
+  margin: 0 auto;
+  width: var(--map-size);
+}
+
+/* legend banner under the map, same width */
+#map-legend {
+  border-top: #ececec solid 1px;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 12px;
+  gap: 4px 16px;
+  line-height: 1.3;
+  margin: 0 auto;
+  min-height: var(--banner-h);
+  padding: 8px 10px;
+  width: var(--map-size);
+}
+
+.legend-item {
+  align-items: center;
+  display: inline-flex;
+}
+
+.swatch {
+  display: inline-block;
+  height: 10px;
+  margin-right: 6px;
+  width: 14px;
+}
+
+.swatch-campus {
+  background-color: rgba(128, 0, 0, 0.45);
+  border: 1px solid #800000;
+}
+
+.swatch-camera {
+  background-color: #1d4ed8;
+  border: 1px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #1d4ed8;
+  height: 8px;
+  width: 8px;
+}
+
+.swatch-wedge {
+  background-color: rgba(29, 78, 216, 0.28);
+  border: 1px solid rgba(29, 78, 216, 0.6);
+}
+
+/* popup, same text styles as the incident map */
+.maplibregl-popup-content {
+  font-family: "Georgia", "serif";
+  padding: 12px 8px 4px 12px;
+}
+
+.maplibregl-popup-close-button {
+  font-size: 18px;
+  padding: 0 6px;
+}
+
+.camera-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  margin-right: 10px;
+  margin-top: 2px;
+  width: 200px;
+}
+
+.camera-information {
+  margin: 0 12px 2px 0;
+  width: 230px;
+}
+
+.camera-information:last-of-type {
+  margin-bottom: 12px;
+}
+
+@media screen and (max-width: 450px) {
+  .camera-information {
+    width: 180px;
+  }
+  .camera-title {
+    width: 170px;
+  }
+}
