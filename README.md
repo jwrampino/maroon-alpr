@@ -5,7 +5,7 @@ Automated license plate reader (ALPR) cameras in Kenwood, Hyde Park, and Woodlaw
 ## Files
 
 ```
-pilot-osm.ipynb   collects cameras from OSM, computes distance to campus
+analysis.ipynb   collects cameras from OSM, computes distance to campus
 data/             camera data and missingness.json
 viz/
   index.html, css/, js/, lib/   the page
@@ -59,7 +59,7 @@ Upload `viz/` (without `build/`, `serve.py`, and `overrides.csv`) to an HTTPS st
   - A blank cell keeps the OSM value.
   - `photo` can either be a file name in `viz/photos/`, or a URL.
   - A replaced value is displayed with "(Maroon reporting)".
-- To fill a value using OSM, edit the camera's node on openstreetmap.org, re-collect in `pilot-osm.ipynb`, then run `make_overlays.py`.
+- To fill a value using OSM, edit the camera's node on openstreetmap.org, re-collect in `analysis.ipynb`, then run `make_overlays.py`.
 
 ## Sources
 
