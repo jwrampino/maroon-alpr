@@ -1,0 +1,2215 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T20:07:45Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 5046361840,
+  "lat": 41.7965623,
+  "lon": -87.5982391,
+  "tags": {
+    "camera:type": "fixed",
+    "check_date": "2024-02-10",
+    "direction": "40",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "ref": "38",
+    "surveillance": "public",
+    "surveillance:type": "ALPR",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 9208131692,
+  "lat": 41.7845093,
+  "lon": -87.5927723,
+  "tags": {
+    "covered": "no",
+    "emergency": "phone",
+    "indoor": "no",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11294661194,
+  "lat": 41.7879445,
+  "lon": -87.5892002,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "dome;fixed",
+    "direction": "105",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "camera;ALPR",
+    "surveillance:zone": "town;traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 11294686249,
+  "lat": 41.7877997,
+  "lon": -87.6059147,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "dome;fixed",
+    "direction": "200",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "camera;ALPR",
+    "surveillance:zone": "town;traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 11294686252,
+  "lat": 41.7878543,
+  "lon": -87.6011308,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "dome;fixed",
+    "direction": "195;249",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "camera;ALPR",
+    "surveillance:zone": "town;traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 11669310561,
+  "lat": 41.8023059,
+  "lon": -87.5922153,
+  "tags": {
+    "access": "yes",
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department",
+    "ref": "72"
+  }
+},
+{
+  "type": "node",
+  "id": 11669318267,
+  "lat": 41.8023029,
+  "lon": -87.5916787,
+  "tags": {
+    "access": "yes",
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department",
+    "ref": "77"
+  }
+},
+{
+  "type": "node",
+  "id": 11681922600,
+  "lat": 41.8025133,
+  "lon": -87.5936790,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department",
+    "ref": "282"
+  }
+},
+{
+  "type": "node",
+  "id": 11709094085,
+  "lat": 41.7966736,
+  "lon": -87.5964598,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department",
+    "ref": "105"
+  }
+},
+{
+  "type": "node",
+  "id": 11709122269,
+  "lat": 41.7933880,
+  "lon": -87.5963644,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "120",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "surveillance": "public",
+    "surveillance:type": "ALPR:camera",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 11731007429,
+  "lat": 41.7934350,
+  "lon": -87.5901893,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department",
+    "ref": "85"
+  }
+},
+{
+  "type": "node",
+  "id": 11731034670,
+  "lat": 41.7957291,
+  "lon": -87.5882245,
+  "tags": {
+    "covered": "yes",
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department",
+    "ref": "127"
+  }
+},
+{
+  "type": "node",
+  "id": 11731044309,
+  "lat": 41.7984961,
+  "lon": -87.5904808,
+  "tags": {
+    "emergency": "phone",
+    "ref": "166"
+  }
+},
+{
+  "type": "node",
+  "id": 11909990352,
+  "lat": 41.8043523,
+  "lon": -87.5917492,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11916588083,
+  "lat": 41.7896820,
+  "lon": -87.5965536,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "144;107",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 11916597231,
+  "lat": 41.7913568,
+  "lon": -87.5963391,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "61;215",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 12184406787,
+  "lat": 41.7948911,
+  "lon": -87.5982617,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "dome;fixed",
+    "direction": "70;141",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "mapillary": "766662710878110",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "camera;ALPR",
+    "surveillance:zone": "town;traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 12184406790,
+  "lat": 41.7949201,
+  "lon": -87.5996261,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "dome",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "mapillary": "136663485121638",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "camera",
+    "surveillance:zone": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 12184445869,
+  "lat": 41.7948989,
+  "lon": -87.6015561,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "300;66",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "mapillary": "898117877401633",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 12184490569,
+  "lat": 41.7945110,
+  "lon": -87.6012344,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "dome",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "mapillary": "208998447572879",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "camera",
+    "surveillance:zone": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 12184490571,
+  "lat": 41.7926591,
+  "lon": -87.6012082,
+  "tags": {
+    "emergency": "phone",
+    "mapillary": "310882613982887",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 12185038419,
+  "lat": 41.7923500,
+  "lon": -87.5992219,
+  "tags": {
+    "emergency": "phone",
+    "mapillary": "3473561386077403",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 12343919529,
+  "lat": 41.7879027,
+  "lon": -87.5962515,
+  "tags": {
+    "camera:direction": "225",
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "emergency": "phone",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 12997440087,
+  "lat": 41.8003495,
+  "lon": -87.6061856,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "323",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Motorola Solutions",
+    "manufacturer:wikidata": "Q634815",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 12997457456,
+  "lat": 41.7996240,
+  "lon": -87.6061719,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14040552401,
+  "lat": 41.7912594,
+  "lon": -87.6036511,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "338",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Motorola Solutions",
+    "manufacturer:wikidata": "Q634815",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14056323105,
+  "lat": 41.7915576,
+  "lon": -87.5982633,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "37;242",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14057206702,
+  "lat": 41.7933089,
+  "lon": -87.6012017,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "211",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14093276601,
+  "lat": 41.7987264,
+  "lon": -87.6061381,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "117",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR:camera",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14111297703,
+  "lat": 41.7895829,
+  "lon": -87.5930721,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "329",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14111304001,
+  "lat": 41.7895859,
+  "lon": -87.5916458,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "33;139",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic:town"
+  }
+},
+{
+  "type": "node",
+  "id": 14120681455,
+  "lat": 41.8321563,
+  "lon": -87.6256420,
+  "tags": {
+    "emergency": "phone"
+  }
+},
+{
+  "type": "node",
+  "id": 14120681456,
+  "lat": 41.8317450,
+  "lon": -87.6261078,
+  "tags": {
+    "emergency": "phone"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819005,
+  "lat": 41.7874301,
+  "lon": -87.5888423,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819006,
+  "lat": 41.7874449,
+  "lon": -87.5889843,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819007,
+  "lat": 41.7800388,
+  "lon": -87.5906765,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819008,
+  "lat": 41.7800133,
+  "lon": -87.5905361,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819009,
+  "lat": 41.7931311,
+  "lon": -87.5875307,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819010,
+  "lat": 41.7931344,
+  "lon": -87.5876767,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819011,
+  "lat": 41.7918962,
+  "lon": -87.5878204,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819012,
+  "lat": 41.7919045,
+  "lon": -87.5879652,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819013,
+  "lat": 41.8007034,
+  "lon": -87.5869892,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819014,
+  "lat": 41.8006987,
+  "lon": -87.5871339,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819015,
+  "lat": 41.8020840,
+  "lon": -87.5874184,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819016,
+  "lat": 41.8020867,
+  "lon": -87.5872728,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819017,
+  "lat": 41.8095914,
+  "lon": -87.5912333,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819018,
+  "lat": 41.7791069,
+  "lon": -87.5907403,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819019,
+  "lat": 41.7791245,
+  "lon": -87.5908798,
+  "tags": {
+    "emergency": "phone",
+    "level": "1",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819020,
+  "lat": 41.7805706,
+  "lon": -87.6021364,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819021,
+  "lat": 41.7810869,
+  "lon": -87.6025637,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819023,
+  "lat": 41.7805736,
+  "lon": -87.6011858,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819024,
+  "lat": 41.7803974,
+  "lon": -87.5987732,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "300",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819025,
+  "lat": 41.7804204,
+  "lon": -87.5973725,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "75",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819027,
+  "lat": 41.7804206,
+  "lon": -87.5962907,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819028,
+  "lat": 41.7804609,
+  "lon": -87.5921728,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14185819029,
+  "lat": 41.7839607,
+  "lon": -87.6061610,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14210443101,
+  "lat": 41.7858167,
+  "lon": -87.6010385,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "332",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14210443102,
+  "lat": 41.7858848,
+  "lon": -87.5964902,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "31;65",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14210446301,
+  "lat": 41.7866774,
+  "lon": -87.5915887,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "127;130",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14215929095,
+  "lat": 41.7842934,
+  "lon": -87.5929271,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "250",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14215929096,
+  "lat": 41.7851815,
+  "lon": -87.5929616,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14215929097,
+  "lat": 41.7854205,
+  "lon": -87.5935653,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14215929098,
+  "lat": 41.7860097,
+  "lon": -87.5945899,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14215929099,
+  "lat": 41.7860191,
+  "lon": -87.5931849,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14215929100,
+  "lat": 41.7860486,
+  "lon": -87.5916047,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "45",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14216036272,
+  "lat": 41.7849562,
+  "lon": -87.5999108,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216036273,
+  "lat": 41.7846144,
+  "lon": -87.5972703,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216036274,
+  "lat": 41.7852881,
+  "lon": -87.5944946,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216036275,
+  "lat": 41.7853171,
+  "lon": -87.5926101,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216036276,
+  "lat": 41.7849439,
+  "lon": -87.5908127,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052101,
+  "lat": 41.7859969,
+  "lon": -87.5909842,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052102,
+  "lat": 41.7860625,
+  "lon": -87.5894992,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "300",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052103,
+  "lat": 41.7859753,
+  "lon": -87.5873204,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052104,
+  "lat": 41.7860390,
+  "lon": -87.5867375,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052105,
+  "lat": 41.7843046,
+  "lon": -87.5915608,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052106,
+  "lat": 41.7850222,
+  "lon": -87.5913316,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052107,
+  "lat": 41.7854720,
+  "lon": -87.5908628,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052108,
+  "lat": 41.7849679,
+  "lon": -87.5902328,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052109,
+  "lat": 41.7847002,
+  "lon": -87.5929802,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052110,
+  "lat": 41.7842814,
+  "lon": -87.5940603,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052111,
+  "lat": 41.7842777,
+  "lon": -87.5948484,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052112,
+  "lat": 41.7850648,
+  "lon": -87.5947248,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052113,
+  "lat": 41.7842778,
+  "lon": -87.5964220,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "75",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052114,
+  "lat": 41.7822904,
+  "lon": -87.5945378,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052115,
+  "lat": 41.7852827,
+  "lon": -87.5961831,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052120,
+  "lat": 41.7858469,
+  "lon": -87.5980647,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052121,
+  "lat": 41.7849386,
+  "lon": -87.5980725,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052122,
+  "lat": 41.7846119,
+  "lon": -87.5987824,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052123,
+  "lat": 41.7842386,
+  "lon": -87.5996709,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052124,
+  "lat": 41.7842472,
+  "lon": -87.5977704,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052125,
+  "lat": 41.7842238,
+  "lon": -87.6009977,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "225;200",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052127,
+  "lat": 41.7851592,
+  "lon": -87.6010167,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052128,
+  "lat": 41.7848928,
+  "lon": -87.6005113,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052129,
+  "lat": 41.7853970,
+  "lon": -87.6013470,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052130,
+  "lat": 41.7841896,
+  "lon": -87.6026261,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed",
+    "direction": "225;125",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052131,
+  "lat": 41.7849368,
+  "lon": -87.6028777,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052132,
+  "lat": 41.7857874,
+  "lon": -87.6029806,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052133,
+  "lat": 41.7857726,
+  "lon": -87.6045832,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed",
+    "direction": "300;45",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052134,
+  "lat": 41.7857656,
+  "lon": -87.6054842,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed",
+    "direction": "300",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052135,
+  "lat": 41.7841704,
+  "lon": -87.6042430,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216052136,
+  "lat": 41.7858175,
+  "lon": -87.5998768,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216109080,
+  "lat": 41.7879643,
+  "lon": -87.5902511,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "125",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14216109081,
+  "lat": 41.7879515,
+  "lon": -87.5913881,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "225",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14216109082,
+  "lat": 41.7879255,
+  "lon": -87.5932871,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216109083,
+  "lat": 41.7879121,
+  "lon": -87.5948342,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216109085,
+  "lat": 41.7878832,
+  "lon": -87.5980718,
+  "tags": {
+    "camera:direction": "125",
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "emergency": "phone",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "traffic",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14216109086,
+  "lat": 41.7878728,
+  "lon": -87.5996550,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216109087,
+  "lat": 41.7878301,
+  "lon": -87.6026281,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216109088,
+  "lat": 41.7878201,
+  "lon": -87.6035992,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216109089,
+  "lat": 41.7878063,
+  "lon": -87.6047396,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216134014,
+  "lat": 41.7879596,
+  "lon": -87.5880600,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216134016,
+  "lat": 41.7891838,
+  "lon": -87.5868225,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216134019,
+  "lat": 41.7901249,
+  "lon": -87.5868638,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216134024,
+  "lat": 41.7913874,
+  "lon": -87.5933566,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216134025,
+  "lat": 41.7913608,
+  "lon": -87.5950081,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216134026,
+  "lat": 41.7914394,
+  "lon": -87.5869276,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216336254,
+  "lat": 41.7801506,
+  "lon": -87.5977591,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14216336255,
+  "lat": 41.7800826,
+  "lon": -87.5987738,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14229661344,
+  "lat": 41.7813971,
+  "lon": -87.6029692,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451314,
+  "lat": 41.7865052,
+  "lon": -87.6043134,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451315,
+  "lat": 41.7870660,
+  "lon": -87.6042822,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451316,
+  "lat": 41.7865744,
+  "lon": -87.6012902,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "130",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451317,
+  "lat": 41.7870899,
+  "lon": -87.6011322,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "332",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451318,
+  "lat": 41.7872660,
+  "lon": -87.5995905,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451319,
+  "lat": 41.7864184,
+  "lon": -87.5995755,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451320,
+  "lat": 41.7872782,
+  "lon": -87.5982968,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451321,
+  "lat": 41.7864334,
+  "lon": -87.5982773,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451322,
+  "lat": 41.7866123,
+  "lon": -87.5938861,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451323,
+  "lat": 41.7871923,
+  "lon": -87.5938960,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451324,
+  "lat": 41.7866218,
+  "lon": -87.5964404,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451325,
+  "lat": 41.7871301,
+  "lon": -87.5962782,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261451326,
+  "lat": 41.7871741,
+  "lon": -87.5914112,
+  "tags": {
+    "camera:mount": "emergency_phone",
+    "camera:type": "fixed;dome",
+    "direction": "330",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "note": "360-degree panoramic surveillance camera",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937066,
+  "lat": 41.7895454,
+  "lon": -87.5947160,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937068,
+  "lat": 41.7895191,
+  "lon": -87.5978879,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937069,
+  "lat": 41.7900626,
+  "lon": -87.5982330,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937071,
+  "lat": 41.7887071,
+  "lon": -87.5997467,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937072,
+  "lat": 41.7886749,
+  "lon": -87.5985312,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937073,
+  "lat": 41.7886054,
+  "lon": -87.6007297,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937074,
+  "lat": 41.7900581,
+  "lon": -87.5996239,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937075,
+  "lat": 41.7896305,
+  "lon": -87.6011368,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937077,
+  "lat": 41.7910768,
+  "lon": -87.6007490,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937078,
+  "lat": 41.7910457,
+  "lon": -87.5986379,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937080,
+  "lat": 41.7906586,
+  "lon": -87.5996012,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937081,
+  "lat": 41.7904839,
+  "lon": -87.6021639,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937083,
+  "lat": 41.7896079,
+  "lon": -87.6021946,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937084,
+  "lat": 41.7896622,
+  "lon": -87.6035400,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937085,
+  "lat": 41.7894468,
+  "lon": -87.6050904,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937086,
+  "lat": 41.7894651,
+  "lon": -87.6060020,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "300;200",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937087,
+  "lat": 41.7911084,
+  "lon": -87.6047798,
+  "tags": {
+    "camera:type": "fixed",
+    "covered": "yes",
+    "direction": "200",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Genetec",
+    "manufacturer:wikidata": "Q30295174",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937088,
+  "lat": 41.7914338,
+  "lon": -87.6059971,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937089,
+  "lat": 41.7913011,
+  "lon": -87.6011825,
+  "tags": {
+    "camera:type": "fixed",
+    "direction": "30",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "manufacturer": "Motorola Solutions",
+    "manufacturer:wikidata": "Q634815",
+    "operator": "University of Chicago Police Department",
+    "surveillance": "public",
+    "surveillance:type": "ALPR;camera",
+    "surveillance:zone": "traffic;town"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937090,
+  "lat": 41.7913451,
+  "lon": -87.5997852,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937091,
+  "lat": 41.7921677,
+  "lon": -87.6024861,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937093,
+  "lat": 41.7931096,
+  "lon": -87.6048457,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937095,
+  "lat": 41.7931869,
+  "lon": -87.5996432,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937096,
+  "lat": 41.7933175,
+  "lon": -87.5982625,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937098,
+  "lat": 41.7932251,
+  "lon": -87.5948039,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261937099,
+  "lat": 41.7934275,
+  "lon": -87.5918068,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261950601,
+  "lat": 41.7935149,
+  "lon": -87.5840730,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261950602,
+  "lat": 41.7935297,
+  "lon": -87.5826765,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261950603,
+  "lat": 41.7935493,
+  "lon": -87.5806327,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261950604,
+  "lat": 41.7953375,
+  "lon": -87.5827012,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261950605,
+  "lat": 41.7974514,
+  "lon": -87.5878934,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261950606,
+  "lat": 41.7953318,
+  "lon": -87.5880505,
+  "tags": {
+    "covered": "yes",
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261950610,
+  "lat": 41.7937718,
+  "lon": -87.6015315,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261950611,
+  "lat": 41.7941749,
+  "lon": -87.5993016,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990031,
+  "lat": 41.7965680,
+  "lon": -87.6023240,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990032,
+  "lat": 41.7978308,
+  "lon": -87.6037800,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990033,
+  "lat": 41.7981825,
+  "lon": -87.5889322,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990034,
+  "lat": 41.7997656,
+  "lon": -87.5874662,
+  "tags": {
+    "direction": "130",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "operator": "University of Chicago Police Department",
+    "surveillance:type": "ALPR",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990035,
+  "lat": 41.8001432,
+  "lon": -87.5881220,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990036,
+  "lat": 41.8005117,
+  "lon": -87.5890399,
+  "tags": {
+    "direction": "330",
+    "emergency": "phone",
+    "man_made": "surveillance",
+    "operator": "University of Chicago Police Department",
+    "surveillance:type": "ALPR",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990037,
+  "lat": 41.7995404,
+  "lon": -87.5995988,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990047,
+  "lat": 41.8004920,
+  "lon": -87.5857334,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990048,
+  "lat": 41.8001888,
+  "lon": -87.5843665,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14261990049,
+  "lat": 41.8021212,
+  "lon": -87.5903817,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14262115332,
+  "lat": 41.8095383,
+  "lon": -87.5974394,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14262115333,
+  "lat": 41.8095071,
+  "lon": -87.5994225,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14291750405,
+  "lat": 41.7851952,
+  "lon": -87.6000487,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14414114086,
+  "lat": 41.7792252,
+  "lon": -87.5880148,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+},
+{
+  "type": "node",
+  "id": 14414114087,
+  "lat": 41.7800615,
+  "lon": -87.5873821,
+  "tags": {
+    "emergency": "phone",
+    "operator": "University of Chicago Police Department"
+  }
+}
+
+  ]
+}
