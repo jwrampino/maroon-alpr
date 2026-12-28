@@ -1,6 +1,6 @@
 # maroon-alpr
 
-Automated license plate reader (ALPR) cameras in Kenwood, Hyde Park, and Woodlawn, collected from OpenStreetMap (OSM). `viz/` is a static map page of the 20 cameras within 90 m of UChicago-owned property.
+Automated license plate reader (ALPR) cameras in Kenwood, Hyde Park, and Woodlawn, collected from OpenStreetMap (OSM). `viz/` is a static map page of the surveillance nodes within 200 m of UChicago-owned property.
 
 ## Files
 
@@ -28,7 +28,7 @@ pmtiles extract https://build.protomaps.com/YYYYMMDD.pmtiles viz/data/basemap.pm
 python viz/build/make_preview.py
 ```
 
-- `make_overlays.py` writes the camera and wedge files from `data/cameras.geojson` and `overrides.csv`.
+- `make_overlays.py` writes the camera and wedge files from `data/surveillance_all.geojson`, `data/overpass_emergency_phones.json`, and `overrides.csv`.
 - `fetch_sources.py` and `make_polygons.py` write the campus polygons and `bbox.json`.
 - `make_preview.py` optionally writes `viz/build/preview.html`.
 - `pmtiles extract` writes the basemap. Retrieve the `pmtiles` tool from https://github.com/protomaps/go-pmtiles/releases (v1.31.2 was used).
